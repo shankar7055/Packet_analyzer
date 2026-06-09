@@ -1,0 +1,19 @@
+# Compiled Binaries
+dpi_engine
+dpi_simple
+packet_analyzer
+
+# Build directories
+build/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# IDEs and OS files
+.DS_Store
+.vscode/
+.idea/
